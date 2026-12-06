@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#081426">
+  <title>PEPE ANGEL BOOKS AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="brand">PEPE ANGEL <span>BOOKS AI</span></div>
+    <p>Tu biblioteca, siempre contigo</p>
+  </header>
+  <main>
+    <section class="panel">
+      <h1>Mi biblioteca</h1>
+      <p class="muted">Añade un libro EPUB, PDF o TXT desde tu dispositivo.</p>
+      <label class="pick">＋ Añadir libro
+        <input id="bookFile" type="file" accept=".epub,.pdf,.txt,application/epub+zip,application/pdf,text/plain">
+      </label>
+      <div id="status" role="status">Todavía no has abierto ningún libro.</div>
+      <div id="bookTitle" class="book-title"></div>
+    </section>
+    <section class="panel reader-panel">
+      <div class="reader-tools">
+        <button id="smaller" aria-label="Reducir letra">A−</button>
+        <button id="larger" aria-label="Aumentar letra">A+</button>
+        <button id="speak">▶ Escuchar</button>
+        <button id="stop">■ Detener</button>
+      </div>
+      <article id="reader" aria-live="polite">
+        <h2>Bienvenido</h2>
+        <p>Abre un libro para comenzar a leer. La lectura en voz alta utiliza las voces instaladas en Android.</p>
+      </article>
+    </section>
+    <section class="panel">
+      <h2>Funciones disponibles</h2>
+      <ul>
+        <li>Importación local de EPUB, PDF y TXT.</li>
+        <li>Lectura en pantalla y ajuste del tamaño de letra.</li>
+        <li>Lectura en voz alta con la síntesis de voz del dispositivo.</li>
+        <li>Los archivos se procesan localmente en esta versión inicial.</li>
+      </ul>
+      <p class="notice">Esta versión no incluye todavía catálogo online, sincronización ni asistente de IA.</p>
+    </section>
+  </main>
+  <footer>PEPE ANGEL BOOKS AI · Versión inicial 0.1.0</footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/epubjs@0.3.93/dist/epub.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
